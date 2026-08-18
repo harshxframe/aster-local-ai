@@ -1,0 +1,123 @@
+/* Aster design tokens.
+   Dark-first, macOS-native feel: layered surfaces, hairline borders, a single
+   periwinkle accent borrowed from the aster flower. */
+
+:root {
+  --accent-h: 252;
+  --accent: hsl(var(--accent-h) 84% 68%);
+  --accent-strong: hsl(var(--accent-h) 84% 62%);
+  --accent-soft: hsl(var(--accent-h) 84% 68% / 0.14);
+  --accent-line: hsl(var(--accent-h) 84% 68% / 0.32);
+  --accent-glow: hsl(var(--accent-h) 84% 60% / 0.28);
+
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+
+  --font-sans: ui-sans-serif, -apple-system, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  --fs-xs: 11.5px;
+  --fs-sm: 12.5px;
+  --fs-md: 13.5px;
+  --fs-base: 14.5px;
+  --fs-lg: 17px;
+  --fs-xl: 22px;
+  --fs-2xl: 30px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 180ms;
+
+  --rail-w: 58px;
+  --sidebar-w: 274px;
+  --content-max: 780px;
+}
+
+/* ---------------------------------------------------------------- dark (default) */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0a0a0e;
+  --bg-deep: #06060a;
+  --surface: #121218;
+  --surface-2: #17171f;
+  --surface-3: #1e1e28;
+  --surface-hover: #1c1c26;
+  --elevated: #1a1a23;
+
+  --text: #edecf2;
+  --text-2: #a9a7b8;
+  --text-3: #6f6d80;
+  --text-inverse: #0a0a0e;
+
+  --line: #24242e;
+  --line-2: #2e2e3a;
+  --line-strong: #3a3a48;
+
+  --sidebar-bg: rgba(14, 14, 19, 0.72);
+  --rail-bg: rgba(9, 9, 13, 0.82);
+  --composer-bg: #16161e;
+  --code-bg: #0d0d13;
+  --user-bubble: #1f1f2b;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 22px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 22px 60px rgba(0, 0, 0, 0.6);
+
+  --green: #4ade80;
+  --amber: #fbbf24;
+  --red: #f87171;
+  --blue: #60a5fa;
+}
+
+/* ---------------------------------------------------------------------- light */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f7f7f9;
+  --bg-deep: #efeff3;
+  --surface: #ffffff;
+  --surface-2: #fafafc;
+  --surface-3: #f1f1f5;
+  --surface-hover: #f2f2f6;
+  --elevated: #ffffff;
+
+  --text: #17171d;
+  --text-2: #5c5c6b;
+  --text-3: #8c8c9c;
+  --text-inverse: #ffffff;
+
+  --line: #e6e6ec;
+  --line-2: #dcdce4;
+  --line-strong: #c9c9d4;
+
+  --sidebar-bg: rgba(246, 246, 249, 0.76);
+  --rail-bg: rgba(240, 240, 245, 0.85);
+  --composer-bg: #ffffff;
+  --code-bg: #f6f6f9;
+  --user-bubble: #ebebf1;
+
+  --shadow-sm: 0 1px 2px rgba(20, 20, 40, 0.06);
+  --shadow-md: 0 6px 22px rgba(20, 20, 40, 0.09);
+  --shadow-lg: 0 22px 60px rgba(20, 20, 40, 0.14);
+
+  --green: #16a34a;
+  --amber: #d97706;
+  --red: #dc2626;
+  --blue: #2563eb;
+}
+
+/* Accent variants used by projects so each workspace has its own identity. */
+[data-accent='aster']   { --accent-h: 252; }
+[data-accent='ocean']   { --accent-h: 205; }
+[data-accent='forest']  { --accent-h: 152; }
+[data-accent='ember']   { --accent-h: 18;  }
+[data-accent='rose']    { --accent-h: 336; }
+[data-accent='gold']    { --accent-h: 42;  }
+
+:root[data-reduce-motion='true'] * {
+  animation-duration: 0.001ms !important;
+  transition-duration: 0.001ms !important;
+}
